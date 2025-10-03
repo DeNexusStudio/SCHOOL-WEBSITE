@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DeNexusDewPoint Academy</title>
+
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Your CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- JS (defer so DOM exists) -->
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <div class="logo">
+        <img src="SLOGO.jpg" alt="School logo (replace logo.png)" />
+        <span class="brand-name">DeNexusDewPoint Academy</span>
+      </div>
+
+      <!-- nav links -->
+      <nav id="navLinks" class="nav-links" aria-label="Primary">
+        <a href="#hero">Home</a>
+        <a href="#founder">Founder</a>
+        <a href="#directors">Directors</a>
+        <a href="#hods">HODs</a>
+        <a href="#staff">Staff</a>
+        <a href="#environment">Environment</a>
+        <a href="#alumni">Alumni</a>
+        <a href="#admissions">Admissions</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- hamburger (mobile) -->
+      <button id="navToggle" class="hamburger" aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation">
+        &#9776;
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO (default background via inline style is optional — JS will change it) -->
+    <section id="hero" class="hero fade-in" aria-label="Hero section" style="background-image:url('https://source.unsplash.com/1600x900/?school')">
+      <div class="hero-overlay">
+        <div class="hero-inner">
+          <h1>Welcome to DeNexusDewPoint Academy</h1>
+          <p>Modern learning for Nursery, Primary and Secondary students</p>
+          <a class="btn" href="#admissions">Apply Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Founder -->
+    <section id="founder" class="section fade-in">
+      <h2>Our Founder</h2>
+      <div class="card single">
+        <img src="DIREC.jpg" alt="Founder">
+        <p>Founder name — short caption/vision</p>
+      </div>
+    </section>
+
+    <!-- Directors -->
+    <section id="directors" class="section fade-in">
+      <h2>Directors</h2>
+      <div class="grid cards-grid">
+        <div class="card"><img src="HOD1.jpg"><h3>Nursery Director</h3></div>
+        <div class="card"><img src="HOD2.jpg"><h3>Primary Director</h3></div>
+        <div class="card"><img src="HOD3.jpg"><h3>Secondary Director</h3></div>
+      </div>
+    </section>
+
+    <!-- HODs -->
+    <section id="hods" class="section fade-in">
+      <h2>Heads of Departments</h2>
+      <div class="grid cards-grid">
+        <div class="card"><img src="https://via.placeholder.com/280x200?text=HOD+Math"><h3>HOD — Mathematics</h3></div>
+        <div class="card"><img src="https://via.placeholder.com/280x200?text=HOD+Science"><h3>HOD — Science</h3></div>
+        <div class="card"><img src="https://via.placeholder.com/280x200?text=HOD+Languages"><h3>HOD — Languages</h3></div>
+      </div>
+    </section>
+
+    <!-- Staff -->
+    <section id="staff" class="section fade-in">
+      <h2>Our Staff</h2>
+      <div class="grid cards-grid">
+        <div class="card"><img src="https://via.placeholder.com/260x200?text=Teacher"><h3>Teacher A</h3></div>
+        <div class="card"><img src="https://via.placeholder.com/260x200?text=Teacher"><h3>Teacher B</h3></div>
+        <div class="card"><img src="https://via.placeholder.com/260x200?text=Assistant"><h3>Support Staff</h3></div>
+      </div>
+    </section>
+
+    <!-- Environment / Gallery -->
+    <section id="environment" class="section fade-in">
+      <h2>School Environment</h2>
+      <div class="gallery-grid">
+        <img src="https://via.placeholder.com/420x260?text=Playground" alt="Playground">
+        <img src="https://via.placeholder.com/420x260?text=Classroom" alt="Classroom">
+        <img src="https://via.placeholder.com/420x260?text=Library" alt="Library">
+      </div>
+    </section>
+
+    <!-- Alumni -->
+    <section id="alumni" class="section fade-in">
+      <h2>Past Graduating Students</h2>
+      <div class="grid cards-grid">
+        <div class="card"><img src="https://via.placeholder.com/300x200?text=Alumni"><h3>Class of 2020</h3></div>
+        <div class="card"><img src="https://via.placeholder.com/300x200?text=Alumni"><h3>Class of 2021</h3></div>
+        <div class="card"><img src="https://via.placeholder.com/300x200?text=Alumni"><h3>Class of 2022</h3></div>
+      </div>
+    </section>
+
+    <!-- Admissions (Google Form link) -->
+    <section id="admissions" class="section fade-in">
+      <h2>Admissions</h2>
+      <div class="admissions-info">
+        <h3>Requirements</h3>
+        <ul>
+          <li>Birth certificate</li>
+          <li>Previous report/records (if any)</li>
+          <li>2 passport photographs</li>
+        </ul>
+        <p><strong>Registration fee:</strong> ₦20,000</p>
+
+        <!-- Replace the link below with your Google Form link -->
+        <a class="btn" href="https://forms.gle/YOUR_GOOGLE_FORM_SHORTLINK" target="_blank" rel="noopener noreferrer">
+          Fill Admission Form (Google Form)
+        </a>
+        <p class="note">After submission, the default Google Forms confirmation appears. You can put a return link in the form's confirmation message (or use an add-on / Apps Script for automatic redirect).</p>
+      </div>
+    </section>
+
+    <!-- Facilities (e-library, computer lab, chemistry lab) -->
+    <section id="facilities" class="section fade-in">
+      <h2>Our Facilities</h2>
+      <div class="facility-grid">
+        <div class="facility-card">
+          <img src="https://via.placeholder.com/320x200?text=E-Library" alt="e-library">
+          <h3>e-Library</h3>
+          <p>Digital resources & reading programs.</p>
+        </div>
+        <div class="facility-card">
+          <img src="https://via.placeholder.com/320x200?text=Computer+Lab" alt="Computer lab">
+          <h3>Computer Lab</h3>
+          <p>Modern computers and coding lessons.</p>
+        </div>
+        <div class="facility-card">
+          <img src="https://via.placeholder.com/320x200?text=Chem+Lab" alt="Chemistry lab">
+          <h3>Chemistry Lab</h3>
+          <p>Safe, supervised practical experiments.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer + Socials -->
+  <footer id="contact" class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <h3>DeNexusDewPoint Academy</h3>
+        <p>23 Unity Road, Asaba | Phone: +234 800 000 0000</p>
+      </div>
+      <div class="social">
+        <!-- put your real links here -->
+        <a href="https://facebook.com/YourSchoolPage" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://twitter.com/YourSchoolHandle" target="_blank" rel="noopener"><i class="fab fa-twitter"></i></a>
+        <a href="https://instagram.com/YourSchoolPage" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+        <a href="https://youtube.com/YourSchoolChannel" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year"></span> DeNexusDewPoint Academy</p>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+</body>
+</html>
